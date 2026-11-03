@@ -1,4 +1,4 @@
-package main.java.br.ufscar.web.database;
+package br.ufscar.web.database;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

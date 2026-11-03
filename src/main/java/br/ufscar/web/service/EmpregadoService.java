@@ -1,8 +1,8 @@
-package main.java.br.ufscar.web.service;
+package br.ufscar.web.service;
 
-import dao.EmpregadoDAO;
-import dto.EmpregadoDTO;
-import model.Empregado;
+import br.ufscar.web.dao.EmpregadoDAO;
+import br.ufscar.web.dto.EmpregadoDTO;
+import br.ufscar.web.model.Empregado;
 
 import java.util.List;
 

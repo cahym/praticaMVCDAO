@@ -1,4 +1,4 @@
-package main.java.br.ufscar.web.model;
+package br.ufscar.web.model;
 
 public class Empregado {
     private final int id;

@@ -1,13 +1,13 @@
-package main.java.br.ufscar.web.controller;
+package br.ufscar.web.controller;
 
 import com.google.gson.Gson;
 import com.google.gson.JsonParseException;
-import dto.EmpregadoDTO;
+import br.ufscar.web.dto.EmpregadoDTO;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
-import service.EmpregadoService;
+import br.ufscar.web.service.EmpregadoService;
 
 import java.io.IOException;
 import java.util.Map;

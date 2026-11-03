@@ -1,7 +1,7 @@
-package main.java.br.ufscar.web.dao;
+package br.ufscar.web.dao;
 
-import main.java.br.ufscar.web.database.ConnectionFactory;
-import main.java.br.ufscar.web.model.Empregado;
+import br.ufscar.web.database.ConnectionFactory;
+import br.ufscar.web.model.Empregado;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
